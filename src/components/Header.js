@@ -65,13 +65,17 @@ const Header = () => {
                 <button
                     className="md:hidden p-2 text-gray-200 hover:text-teal-400 focus:outline-none transition-colors duration-300"
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
-                    aria-label="Toggle menu"
+                    aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+                    aria-expanded={isMenuOpen}
+                    aria-controls="mobile-navigation"
                 >
                     {isMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
                 </button>
 
                 {/* Mobile Navigation */}
                 <div
+                    id="mobile-navigation"
+                    aria-hidden={!isMenuOpen}
                     className={`fixed inset-0 bg-gray-950/95 backdrop-blur-xl transform transition-transform duration-300 ease-in-out ${
                         isMenuOpen ? 'translate-x-0' : 'translate-x-full'
                     } md:hidden`}
