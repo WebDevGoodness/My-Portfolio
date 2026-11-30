@@ -114,7 +114,7 @@ const Footer = () => {
 
                 {/* Copyright */}
                 <div className="pt-8 text-center">
-                    <p className="text-sm text-gray-500">
+                    <p className="text-sm text-gray-400">
                         © {currentYear} Goodness Babasola. All rights reserved.
                     </p>
                 </div>

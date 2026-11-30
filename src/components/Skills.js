@@ -39,9 +39,9 @@ const Skills = () => {
 
     const getLevelColor = (level) => {
         switch (level) {
-            case "Expert": return "bg-green-600 border-green-700";
+            case "Expert": return "bg-green-700 border-green-800";
             case "Advanced": return "bg-blue-600 border-blue-700";
-            case "Intermediate": return "bg-yellow-600 border-yellow-700";
+            case "Intermediate": return "bg-yellow-700 border-yellow-800";
             default: return "bg-gray-600 border-gray-700";
         }
     };
@@ -72,7 +72,7 @@ const Skills = () => {
                         >
                             <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-blue-600 to-teal-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                             <div className="flex items-center gap-4 mb-5 text-2xl">
-                                <span className="text-3xl p-2 rounded-full bg-gray-700 group-hover:bg-blue-600 transition-colors duration-300 text-gray-200 group-hover:text-white">
+                                <span aria-hidden="true" className="text-3xl p-2 rounded-full bg-gray-700 group-hover:bg-blue-600 transition-colors duration-300 text-gray-200 group-hover:text-white">
                                     {category.icon}
                                 </span>
                                 <h3 className="text-2xl font-bold text-white group-hover:text-teal-400 transition-colors duration-300">{category.title}</h3>
@@ -83,7 +83,12 @@ const Skills = () => {
                                         key={skillIndex}
                                         className="inline-flex items-center space-x-2 bg-gray-700 text-gray-200 px-4 py-2 rounded-full text-md font-medium border border-gray-600 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:border-blue-500 group-hover:bg-gray-600"
                                     >
-                                        <span className="text-lg text-blue-400 group-hover:text-teal-300">{skill.icon}</span>
+                                        <span
+                                            aria-hidden="true"
+                                            className="text-lg text-blue-400 group-hover:text-teal-300"
+                                        >
+                                            {skill.icon}
+                                        </span> 
                                         <span>{skill.name}</span>
                                         <span className={`text-xs font-bold text-white px-2 py-0.5 rounded-full ${getLevelColor(skill.level)}`}>
                                             {skill.level}

@@ -146,7 +146,7 @@ const Contact = () => {
                                     <span className="text-md text-gray-200">Considering full-time roles</span>
                                 </div>
                             </div>
-                            <p className="text-sm text-gray-500 mt-6">Response time: Usually within 24 hours.</p>
+                            <p className="text-sm text-gray-400 mt-6">Response time: Usually within 24 hours.</p>
                         </div>
                     </div>
                 </div>
