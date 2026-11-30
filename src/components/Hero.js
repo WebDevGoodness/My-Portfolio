@@ -1,5 +1,5 @@
 import { ArrowDown, Download } from "lucide-react";
-import myCV from "../assets/GOODNESS-CV.pdf";
+import myCV from "../assets/Goodness-Babasola-Full-Stack-Developer-CV.pdf";
 const hero_img = `${process.env.PUBLIC_URL}/Tech.webp`;// Assuming this is your profile image
 
 const Hero = () => {
@@ -26,11 +26,12 @@ const Hero = () => {
                                 GOODNESS
                             </h1>
                             <h2 className="text-2xl md:text-4xl text-gray-300 font-semibold animate-fade-in-right">
-                                Frontend Web Developer
+                                Full-Stack Developer
                             </h2>
                             <p className="text-lg md:text-xl text-gray-400 max-w-lg mx-auto lg:mx-0 animate-fade-in-up">
                                 Passionate about creating beautiful, functional, and user-centered digital experiences.
-                                Specialized in modern web technologies and scalable solutions.
+                                I build responsive and user-friendly web applications, transforming ideas into functional digital experiences using React, JavaScript, Node.js and modern web technologies.
+                                I enjoy solving problems, writing clean code and building solutions that make a difference. Specialized in modern web technologies and scalable solutions.
                             </p>
                         </div>
 
