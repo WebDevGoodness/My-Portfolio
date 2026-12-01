@@ -69,7 +69,7 @@ const Contact = () => {
                             <WhatsAppQRCode />
 
                         {/* Social Links */}
-                        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transform hover:scale-105 transition-all duration-300 border border-gray-700 hover:border-purple-500 relative group overflow-hidden">
+                        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transition-colors duration-300 border border-gray-700 hover:border-purple-500 relative group overflow-hidden">
                             <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-purple-600 to-pink-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                             <h3 className="text-2xl font-bold text-gray-100 mb-6 flex items-center gap-3">
                                 <Twitter className="w-6 h-6 text-purple-400" /> Follow Me
@@ -81,7 +81,7 @@ const Contact = () => {
                                         href={social.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="w-16 h-16 bg-gray-700 rounded-full flex items-center justify-center text-gray-300 hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500 hover:text-white transition-all duration-300 transform hover:scale-110 shadow-lg"
+                                        className="w-16 h-16 bg-gray-700 rounded-full flex items-center justify-center text-gray-300 hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500 hover:text-white transition-all duration-300 transform hover:scale-110 shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800"
                                         aria-label={social.label}
                                     >
                                         <social.icon className="w-8 h-8" />
@@ -97,7 +97,7 @@ const Contact = () => {
                     {/* Right Column: Contact Info & Availability */}
                     <div className="space-y-10 animate-fade-in-right">
                         {/* Contact Information */}
-                        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transform hover:scale-105 transition-all duration-300 border border-gray-700 hover:border-blue-500 relative group overflow-hidden">
+                        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transform-colors duration-300 border border-gray-700 hover:border-blue-500 relative group overflow-hidden">
                             <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-blue-600 to-teal-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                             <h3 className="text-2xl font-bold text-gray-100 mb-6 flex items-center gap-3">
                                 <Mail className="w-6 h-6 text-blue-400" /> Direct Contact
@@ -113,7 +113,7 @@ const Contact = () => {
                                             {item.href ? (
                                                 <a
                                                     href={item.href}
-                                                    className="text-lg font-medium text-white hover:text-blue-400 transition-colors duration-300"
+                                                    className="text-lg font-medium text-white hover:text-blue-400 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800"
                                                 >
                                                     {item.value}
                                                 </a>
@@ -145,6 +145,15 @@ const Contact = () => {
                                     <div className="w-4 h-4 bg-blue-500 rounded-full flex-shrink-0 animate-pulse"></div>
                                     <span className="text-md text-gray-200">Considering full-time roles</span>
                                 </div>
+                                <div className="flex items-center gap-3">
+                                    <div className="w-4 h-4 bg-purple-500 rounded-full flex-shrink-0 animate-pulse"></div>
+                                    <span className="text-md text-gray-200">Open to remote opportunities</span>
+                                </div>
+
+                                <div className="flex items-center gap-3">
+                                    <div className="w-4 h-4 bg-teal-500 rounded-full flex-shrink-0 animate-pulse"></div>
+                                    <span className="text-md text-gray-200">Interested in team collaborations</span>
+                                </div>
                             </div>
                             <p className="text-sm text-gray-400 mt-6">Response time: Usually within 24 hours.</p>
                         </div>
@@ -161,7 +170,7 @@ const Contact = () => {
                     </p>
                     <a
                         href="mailto:goodness.babasola.dev@gmail.com"
-                        className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-green-500 to-blue-600 text-white rounded-full font-bold text-xl shadow-lg hover:from-green-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105"
+                        className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-green-500 to-blue-600 text-white rounded-full font-bold text-xl shadow-lg hover:from-green-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800"
                     >
                         <Mail className="w-6 h-6 mr-3" />
                         Let's Work Together

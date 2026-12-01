@@ -5,7 +5,7 @@ import { MessageSquare } from 'lucide-react'; // Assuming you have lucide-react 
 
 const WhatsAppQRCode = () => {
     return (
-        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transform hover:scale-105 transition-all duration-300 border border-gray-700 hover:border-green-500 relative group overflow-hidden">
+        <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transform-colors duration-300 border border-gray-700 hover:border-green-500 relative group overflow-hidden">
             <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-green-600 to-teal-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
             <h3 className="text-2xl font-bold text-gray-100 mb-6 flex items-center justify-center gap-3">
                 <MessageSquare className="w-7 h-7 text-green-400" /> WhatsApp
@@ -15,10 +15,23 @@ const WhatsAppQRCode = () => {
                     <img
                         src={contact_icon}
                         alt="QR Code to WhatsApp"
+                        loading="lazy"
+                        decoding="async"
                         className="w-48 h-48 object-contain" // Adjusted size for better visual
+                        width="192"
+                        height="192"
                     />
                 </div>
                 <p className="text-md text-gray-300 text-center max-w-xs">Scan the QR code to connect with me instantly on WhatsApp for inquiries or project discussions.</p>
+                <a
+                    href="https://wa.me/2347081217588"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-600 text-white font-semibold rounded-full hover:bg-green-700 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-800"
+                >
+                    <MessageSquare className="w-5 h-5" />
+                    Chat on WhatsApp
+                </a>
             </div>
             {/* Custom Tailwind CSS Animations (if not already in parent component or global stylesheet) */}
             <style jsx>{`
