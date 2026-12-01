@@ -4,6 +4,24 @@ import { Github, ExternalLink, Award, Briefcase } from "lucide-react"; // Added 
 const Projects = () => {
     const projects = [
         {
+            title: "Olusegun Babalola Ministry Website",
+            description: "A full-stack ministry website with a secure admin dashboard for managing Wisdom Nuggets, role-based authentication, and a contact system with email notifications.",
+            image: `${process.env.PUBLIC_URL}/ministry.webp`,
+            technologies: [
+                "React",
+                "Tailwind CSS",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Mongoose",
+                "JWT",
+                "Nodemailer"
+            ],
+            githubUrl: "https://github.com/WebDevGoodness/olusegunbabalola",
+            liveUrl: "https://olusegunbabalola.vercel.app/",
+            featured: true
+        },
+        {
             title: "NBA Score and Timer Board",
             description: "A dynamic NBA score and timer board application that allows users to keep track of game scores and time in real-time.",
             image: `${process.env.PUBLIC_URL}/board.webp`,
@@ -14,7 +32,7 @@ const Projects = () => {
         },
         {
             title: "GitHub Profile",
-            description: "A comprehensive githup profile finder, that display github users details",
+            description: "A responsive GitHub profile finder that allows users to search for GitHub accounts and view profile information.",
             image: `${process.env.PUBLIC_URL}/github.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/github-profile-finder",
@@ -41,7 +59,7 @@ const Projects = () => {
         },
         {
             title: "Website Coming Soon",
-            description: "A fun and interactive Tic Tac Toe game that allows two players to compete against each other with a sleek user interface.",
+            description: "A responsive coming-soon landing page designed to build anticipation for an upcoming website, featuring a clean layout and engaging user interface.",
             image: `${process.env.PUBLIC_URL}/soon.webp`,
             technologies: ["JavaScript", "HTML", "CSS"],
             githubUrl: "https://github.com/WebDevGoodness/Website-Coming-Soon",
@@ -78,20 +96,22 @@ const Projects = () => {
                     </h3>
                     <div className="grid lg:grid-cols-2 gap-10">
                         {featuredProjects.map((project, index) => (
-                            <div key={index} className="bg-gray-800 rounded-xl shadow-2xl p-7 transform hover:scale-105 transition-all duration-300 border border-gray-700 hover:border-teal-500 relative group overflow-hidden animate-fade-in-left">
+                            <div key={index} className="bg-gray-800 rounded-xl shadow-2xl p-7 transform-colors duration-300 border border-gray-700 hover:border-teal-500 relative group overflow-hidden animate-fade-in-left">
                                 <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-teal-600 to-blue-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
                                 <div className="relative overflow-hidden rounded-lg mb-6 shadow-xl">
                                     <img
                                         src={project.image}
                                         alt={project.title}
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300"
                                     />
-                                    <div className="absolute inset-0 bg-black/60 flex items-center justify-center space-x-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    <div className="absolute inset-0 bg-black/60 flex items-center justify-center space-x-4 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100 transition-opacity duration-300">
                                         <a
                                             href={project.githubUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-full text-md font-medium border border-purple-700 hover:bg-purple-700 transition-colors shadow-lg"
+                                            className="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-full text-md font-medium border border-purple-700 hover:bg-purple-700 transition-colors shadow-lg focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
                                         >
                                             <Github className="w-5 h-5 mr-2" />
                                             Code
@@ -100,7 +120,7 @@ const Projects = () => {
                                             href={project.liveUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center px-4 py-2 bg-pink-600 text-white rounded-full text-md font-medium border border-pink-700 hover:bg-pink-700 transition-colors shadow-lg"
+                                            className="inline-flex items-center px-4 py-2 bg-pink-600 text-white rounded-full text-md font-medium border border-pink-700 hover:bg-pink-700 transition-colors shadow-lg focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
                                         >
                                             <ExternalLink className="w-5 h-5 mr-2" />
                                             Live Demo
@@ -141,6 +161,8 @@ const Projects = () => {
                                     <img
                                         src={project.image}
                                         alt={project.title}
+                                        loading="lazy"
+                                        decoding="async"
                                         className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-300"
                                     />
                                 </div>
