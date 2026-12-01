@@ -4,7 +4,7 @@ const About = () => {
     return (
         <section id="about" className="py-20 px-4 bg-gradient-to-br from-gray-900 to-gray-800 text-gray-100">
             <div className="container mx-auto max-w-7xl">
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="grid lg:grid-cols-2 gap-16 items-stretch">
                     {/* Left Content - Text */}
                     <div className="order-1 lg:order-1 space-y-8 p-6 bg-gray-800 rounded-xl shadow-2xl">
                         <div>
@@ -73,17 +73,12 @@ const About = () => {
                     </div>
 
                     {/* Right Content - Image */}
-                    <div className="order-2 lg:order-2">
-                        <div className="relative group cursor-pointer">
-                            <img
-                                src={`${process.env.PUBLIC_URL}/about.webp`}
-                                alt="Goodness Babasola, Full-Stack Developer"
-                                className="rounded-3xl w-full h-[500px] object-cover object-center shadow-2xl transition-transform duration-700 group-hover:scale-105 group-hover:rotate-3"
-                            />
-                            <div className="absolute inset-0 bg-gradient-to-br from-teal-500/30 via-blue-500/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-teal-600 rounded-full mix-blend-screen filter blur-xl opacity-30 animate-pulse"></div>
-                            <div className="absolute -top-4 -right-4 w-40 h-40 bg-blue-600 rounded-full mix-blend-screen filter blur-xl opacity-30 animate-pulse animation-delay-2000"></div>
-                        </div>
+                    <div className="order-2 lg:order-2 flex items-center">
+                        <img
+                            src={`${process.env.PUBLIC_URL}/about.webp`}
+                            alt="Goodness Babasola, Full-Stack Developer"
+                            className="block w-full h-auto object-contain rounded-3xl shadow-2xl"
+                        />
                     </div>
                 </div>
             </div>
