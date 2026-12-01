@@ -73,11 +73,11 @@ const About = () => {
                     </div>
 
                     {/* Right Content - Image */}
-                    <div className="order-2 lg:order-2 flex items-center">
+                    <div className="order-2 lg:order-2 lg:h-full">
                         <img
                             src={`${process.env.PUBLIC_URL}/about.webp`}
                             alt="Goodness Babasola, Full-Stack Developer"
-                            className="block w-full h-auto object-contain rounded-3xl shadow-2xl"
+                            className="block w-full lg:h-full h-auto lg:object-cover lg:object-top rounded-3xl shadow-2xl"
                         />
                     </div>
                 </div>
