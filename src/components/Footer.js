@@ -60,12 +60,12 @@ const Footer = () => {
                             Quick Links
                         </h4>
 
-                        <nav className="flex flex-col gap-3">
+                        <nav aria-label="Footer navigation" className="flex flex-col gap-3">
                             {quickLinks.map((link) => (
                                 <a
                                     key={link.id}
                                     href={`#${link.id}`}
-                                    className="text-gray-400 hover:text-teal-400 transition-colors"
+                                    className="text-gray-400 hover:text-teal-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-950 rounded-sm"
                                 >
                                     {link.label}
                                 </a>
@@ -94,7 +94,7 @@ const Footer = () => {
                             Connect With Me
                         </h4>
 
-                        <div className="flex flex-wrap gap-3">
+                        <div className="flex flex-wrap justify-center sm:justify-start gap-3">
                             {socialLinks.map(({ label, href, icon: Icon }) => (
                                 <a
                                     key={label}
@@ -102,7 +102,7 @@ const Footer = () => {
                                     target={label === "Email" ? undefined : "_blank"}
                                     rel={label === "Email" ? undefined : "noopener noreferrer"}
                                     aria-label={label}
-                                    className="w-11 h-11 flex items-center justify-center rounded-full bg-gray-800 text-gray-300 hover:bg-teal-500 hover:text-white transition-all duration-300"
+                                    className="w-11 h-11 flex items-center justify-center rounded-full bg-gray-800 text-gray-300 hover:bg-teal-500 hover:text-white transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-950"
                                 >
                                     <Icon size={20} />
                                 </a>
