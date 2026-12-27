@@ -1,6 +1,7 @@
 
 import { Mail, Phone, MapPin, Github, Linkedin, Twitter, Briefcase } from "lucide-react"; // Added MessageSquare, Briefcase, DollarSign
 import WhatsAppQRCode from "./WhatsAppQrcode";
+import ContactForm from "./ContactForm";
 
 const Contact = () => {
 
@@ -65,8 +66,9 @@ const Contact = () => {
                     {/* Left Column: WhatsApp QR and Socials */}
                     <div className="space-y-10 animate-fade-in-left">
 
-                        {/* WhatsApp QR Code */}                             
-                            <WhatsAppQRCode />
+                        {/* WhatsApp QR Code */}
+                        <ContactForm />                          
+                        <WhatsAppQRCode />
 
                         {/* Social Links */}
                         <div className="bg-gray-800 rounded-xl shadow-2xl p-7 transition-colors duration-300 border border-gray-700 hover:border-purple-500 relative group overflow-hidden">
