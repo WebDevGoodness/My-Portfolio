@@ -104,10 +104,10 @@ const Hero = () => {
                     0%, 100% { transform: translateY(0); }
                     50% { transform: translateY(-8px); }
                 }
-                .animate-fade-in-down { animation: fade-in-down 0.8s ease-out forwards; }
-                .animate-fade-in-left { animation: fade-in-left 0.8s ease-out forwards; animation-delay: 0.2s; }
-                .animate-fade-in-right { animation: fade-in-right 0.8s ease-out forwards; animation-delay: 0.4s; }
-                .animate-fade-in-up { animation: fade-in-up 0.8s ease-out forwards; animation-delay: 0.6s; }
+                .animate-fade-in-down { animation: fade-in-down 0.8s ease-out both; }
+                .animate-fade-in-left { animation: fade-in-left 0.8s ease-out both; animation-delay: 0.2s; }
+                .animate-fade-in-right { animation: fade-in-right 0.8s ease-out both; animation-delay: 0.4s; }
+                .animate-fade-in-up { animation: fade-in-up 0.8s ease-out both; animation-delay: 0.6s; }
                 .animate-bounce-slow { animation: bounce-slow 1.5s infinite; }
                 .animate-blob { animation: blob 7s infinite cubic-bezier(0.68, -0.55, 0.27, 1.55); }
                 .animation-delay-1000 { animation-delay: 1s; }

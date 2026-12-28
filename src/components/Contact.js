@@ -203,10 +203,10 @@ const Contact = () => {
                     66% { transform: translate(-20px, 20px) scale(0.9); }
                     100% { transform: translate(0px, 0px) scale(1); }
                 }
-                .animate-fade-in-down { animation: fade-in-down 0.8s ease-out forwards; }
-                .animate-fade-in-up { animation: fade-in-up 0.8s ease-out forwards; }
-                .animate-fade-in-left { animation: fade-in-left 0.8s ease-out forwards; animation-delay: 0.2s; }
-                .animate-fade-in-right { animation: fade-in-right 0.8s ease-out forwards; animation-delay: 0.4s; }
+                .animate-fade-in-down { animation: fade-in-down 0.8s ease-out both; }
+                .animate-fade-in-up { animation: fade-in-up 0.8s ease-out both; }
+                .animate-fade-in-left { animation: fade-in-left 0.8s ease-out both; animation-delay: 0.2s; }
+                .animate-fade-in-right { animation: fade-in-right 0.8s ease-out both; animation-delay: 0.4s; }
                 .animate-blob { animation: blob 7s infinite cubic-bezier(0.68, -0.55, 0.27, 1.55); }
                 .animation-delay-200 { animation-delay: 0.2s; }
                 .animation-delay-600 { animation-delay: 0.6s; }

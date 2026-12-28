@@ -209,11 +209,11 @@ const Skills = () => {
                 }
 
                 .animate-fade-in-down {
-                    animation: fade-in-down 0.8s ease-out forwards;
+                    animation: fade-in-down 0.8s ease-out both;
                 }
 
                 .animate-fade-in-up {
-                    animation: fade-in-up 0.8s ease-out forwards;
+                    animation: fade-in-up 0.8s ease-out both;
                 }
 
                 .animate-blob {
