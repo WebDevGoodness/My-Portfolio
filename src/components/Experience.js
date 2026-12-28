@@ -19,7 +19,7 @@ const Experience = () => {
             title: "Frontend Developer",
             company: "Bank Of Industry",
             location: "Ogbomoso, Oyo State",
-            duration: "May 2025 - August 2025",
+            duration: "April 2025 - September 2025",
             type: "Internship",
             description: [
                 "Developed responsive web applications, enhancing user experience across various devices.",

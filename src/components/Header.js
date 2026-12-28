@@ -24,6 +24,7 @@ const Header = () => {
     };
 
     return (
+        <>
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
                 scrolled ? 'bg-gray-900/90 backdrop-blur-lg shadow-xl' : 'bg-transparent'
@@ -76,9 +77,9 @@ const Header = () => {
                 <div
                     id="mobile-navigation"
                     aria-hidden={!isMenuOpen}
-                    className={`fixed inset-0 bg-gray-950/95 backdrop-blur-xl transform transition-transform duration-300 ease-in-out ${
-                        isMenuOpen ? 'translate-x-0' : 'translate-x-full'
-                    } md:hidden`}
+                    className={`fixed inset-0 z-50 bg-gray-950/95 backdrop-blur-xl transform transition-all duration-300 ease-in-out ${
+                        isMenuOpen ? 'translate-x-0 visible' : 'translate-x-full invisible'
+                        } md:hidden`}
                 >
                     <div className="flex justify-end p-6">
                         <button
@@ -110,6 +111,7 @@ const Header = () => {
                 </div>
             </div>
         </header>
+        </>
     );
 };
 
