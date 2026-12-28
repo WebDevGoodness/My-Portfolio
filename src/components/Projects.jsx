@@ -6,7 +6,7 @@ const Projects = () => {
         {
             title: "Olusegun Babalola Ministry Website",
             description: "A full-stack ministry website with a secure admin dashboard for managing Wisdom Nuggets, role-based authentication, and a contact system with email notifications.",
-            image: `${process.env.PUBLIC_URL}/ministry.webp`,
+            image: `/ministry.webp`,
             technologies: [
                 "React",
                 "Tailwind CSS",
@@ -24,7 +24,7 @@ const Projects = () => {
         {
             title: "NBA Score and Timer Board",
             description: "A dynamic NBA score and timer board application that allows users to keep track of game scores and time in real-time.",
-            image: `${process.env.PUBLIC_URL}/board.webp`,
+            image: `/board.webp`,
             technologies: ["React", "TypeScript", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/NBA-Counter-App",
             liveUrl: "https://nba-counter-app.vercel.app/",
@@ -33,7 +33,7 @@ const Projects = () => {
         {
             title: "GitHub Profile",
             description: "A responsive GitHub profile finder that allows users to search for GitHub accounts and view profile information.",
-            image: `${process.env.PUBLIC_URL}/github.webp`,
+            image: `/github.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/github-profile-finder",
             liveUrl: "https://github-profile-finder-liard.vercel.app/",
@@ -42,7 +42,7 @@ const Projects = () => {
         {
             title: "TO-DO App",
             description: "A sleek and responsive to-do application that helps users manage their tasks efficiently with features like task addition, deletion, and editing.",
-            image: `${process.env.PUBLIC_URL}/todo.webp`,
+            image: `/todo.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/to-do-list",
             liveUrl: "https://to-do-list-eight-green-35.vercel.app/",
@@ -51,7 +51,7 @@ const Projects = () => {
         {
             title: "QR Code Generator",
             description: "A simple and efficient QR code generator that allows users to create QR codes for URLs and text inputs.",
-            image: `${process.env.PUBLIC_URL}/qrCode.webp`,
+            image: `/qrCode.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/Qr-code-generator",
             liveUrl: "https://qr-code-generator-one-drab.vercel.app/",
@@ -60,7 +60,7 @@ const Projects = () => {
         {
             title: "Website Coming Soon",
             description: "A responsive coming-soon landing page designed to build anticipation for an upcoming website, featuring a clean layout and engaging user interface.",
-            image: `${process.env.PUBLIC_URL}/soon.webp`,
+            image: `/soon.webp`,
             technologies: ["JavaScript", "HTML", "CSS"],
             githubUrl: "https://github.com/WebDevGoodness/Website-Coming-Soon",
             liveUrl: "https://website-coming-soon-bice.vercel.app/",
