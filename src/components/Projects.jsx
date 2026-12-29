@@ -5,7 +5,7 @@ const Projects = () => {
     const projects = [
         {
             title: "Olusegun Babalola Ministry Website",
-            description: "A full-stack ministry website with a secure admin dashboard for managing Wisdom Nuggets, role-based authentication, and a contact system with email notifications.",
+            description: "A full-stack website for a ministry, with an admin dashboard for managing Wisdom Nuggets, role-based access, and a contact system that sends email notifications.",
             image: `/ministry.webp`,
             technologies: [
                 "React",
@@ -23,7 +23,7 @@ const Projects = () => {
         },
         {
             title: "NBA Score and Timer Board",
-            description: "A dynamic NBA score and timer board application that allows users to keep track of game scores and time in real-time.",
+            description: "A scoreboard and game timer for basketball, built with React and TypeScript to track scores and time live during a game.",
             image: `/board.webp`,
             technologies: ["React", "TypeScript", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/NBA-Counter-App",
@@ -32,7 +32,7 @@ const Projects = () => {
         },
         {
             title: "GitHub Profile",
-            description: "A responsive GitHub profile finder that allows users to search for GitHub accounts and view profile information.",
+            description: "Search any GitHub username and view the account's profile details in a responsive interface.",
             image: `/github.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/github-profile-finder",
@@ -41,7 +41,7 @@ const Projects = () => {
         },
         {
             title: "TO-DO App",
-            description: "A sleek and responsive to-do application that helps users manage their tasks efficiently with features like task addition, deletion, and editing.",
+            description: "A responsive task manager for adding, editing and deleting daily to-dos.",
             image: `/todo.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/to-do-list",
@@ -50,7 +50,7 @@ const Projects = () => {
         },
         {
             title: "QR Code Generator",
-            description: "A simple and efficient QR code generator that allows users to create QR codes for URLs and text inputs.",
+            description: "Turns any link or text into a QR code.",
             image: `/qrCode.webp`,
             technologies: ["React", "Tailwind CSS"],
             githubUrl: "https://github.com/WebDevGoodness/Qr-code-generator",
